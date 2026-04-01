@@ -1,5 +1,4 @@
 FROM python:3.9-slim-bullseye
-LABEL maintainer="Razvan Crainea <razvan@opensips.org>"
 
 USER root
 
