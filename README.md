@@ -53,6 +53,20 @@ docker run -d --name opensips-cli opensips/opensips-cli:latest \
 		   -o url=http://8.8.8.8:8888/mi -x mi ps
 ```
 
+If you want to keep the behavior of starting a temporary container for each
+command, you can add an alias to `~/.bashrc`:
+```
+echo "alias osmi='docker run --rm --net=host ue-test.harbor.useasy.net/ue/opensips-cli-arm:latest -o url=http://127.0.0.1:8000/mi -x mi'" >> ~/.bashrc
+source ~/.bashrc
+```
+
+Then run MI commands like:
+```
+osmi clusterer_list
+osmi clusterer_list_topology
+osmi clusterer_list_cap
+```
+
 ## DockerHub
 
 Docker images are available on
