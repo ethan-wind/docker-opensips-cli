@@ -13,7 +13,7 @@ RUN apt-get -y update -qq && \
 RUN git clone https://github.com/OpenSIPS/opensips-cli.git /usr/src/opensips-cli && \
     cd /usr/src/opensips-cli && \
     pip3 install --upgrade pip setuptools wheel && \
-    pip3 install greenlet && \
+    pip3 install greenlet opensips && \
     python3 setup.py install clean --all && \
     cd / && rm -rf /usr/src/opensips-cli
 
